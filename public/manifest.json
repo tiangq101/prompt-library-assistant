@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "提示词管理助手",
+  "description": "个人提示词文库，支持本地保存、标题搜索、一键复制和飞书多维表格同步。",
+  "version": "0.1.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "提示词管理助手"
+  },
+  "options_page": "manage.html",
+  "permissions": ["storage", "clipboardWrite"],
+  "host_permissions": ["https://open.feishu.cn/*"]
+}
